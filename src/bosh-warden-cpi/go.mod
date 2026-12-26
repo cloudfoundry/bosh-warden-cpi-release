@@ -3,16 +3,16 @@ module bosh-warden-cpi
 go 1.26.12
 
 require (
-	code.cloudfoundry.org/garden v0.16.0
-	github.com/cloudfoundry/bosh-cpi-go v0.0.0-20261208175316-49d7f309bbc3
-	github.com/cloudfoundry/bosh-utils v0.0.681
-	github.com/onsi/ginkgo/v2 v2.40.0
-	github.com/onsi/gomega v1.47.2
+	code.cloudfoundry.org/garden v0.17.0
+	github.com/cloudfoundry/bosh-cpi-go v0.0.0-20261221183653-d21c7ba0f203
+	github.com/cloudfoundry/bosh-utils v0.0.683
+	github.com/onsi/ginkgo/v2 v2.40.3
+	github.com/onsi/gomega v1.47.3
 	go.yaml.in/yaml/v3 v3.0.6
 )
 
 require (
-	code.cloudfoundry.org/lager/v3 v3.99.0 // indirect
+	code.cloudfoundry.org/lager/v3 v3.100.0 // indirect
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
 	github.com/bmatcuk/doublestar v1.3.4 // indirect
 	github.com/bmizerany/pat v0.0.0-20210406213842-e4b6760bdd6f // indirect
