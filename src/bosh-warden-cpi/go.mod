@@ -3,16 +3,16 @@ module bosh-warden-cpi
 go 1.26.12
 
 require (
-	code.cloudfoundry.org/garden v0.17.0
-	github.com/cloudfoundry/bosh-cpi-go v0.0.0-20261221183653-d21c7ba0f203
+	code.cloudfoundry.org/garden v0.18.0
+	github.com/cloudfoundry/bosh-cpi-go v0.0.0-20261231182756-812d59592cda
 	github.com/cloudfoundry/bosh-utils v0.0.683
-	github.com/onsi/ginkgo/v2 v2.40.3
-	github.com/onsi/gomega v1.47.3
+	github.com/onsi/ginkgo/v2 v2.41.2
+	github.com/onsi/gomega v1.47.8
 	go.yaml.in/yaml/v3 v3.0.6
 )
 
 require (
-	code.cloudfoundry.org/lager/v3 v3.100.0 // indirect
+	code.cloudfoundry.org/lager/v3 v3.101.0 // indirect
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
 	github.com/bmatcuk/doublestar v1.3.4 // indirect
 	github.com/bmizerany/pat v0.0.0-20210406213842-e4b6760bdd6f // indirect
@@ -20,7 +20,7 @@ require (
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-task/slim-sprig/v3 v3.0.0 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
-	github.com/google/pprof v0.0.0-20261213200306-ca7c90aa472b // indirect
+	github.com/google/pprof v0.0.0-20261230204839-d7239a2d8d7f // indirect
 	github.com/jpillora/backoff v1.1.0 // indirect
 	github.com/nu7hatch/gouuid v0.0.0-20131221200532-179d4d0c4d8d // indirect
 	github.com/nxadm/tail v1.4.11 // indirect
